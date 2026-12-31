@@ -43,7 +43,7 @@ An interactive Power BI dashboard designed to analyse sales transactions, revenu
 - `Trionix_Sales_Analytics_Project_Report.docx` — Project report.
 
 ## Author
-Janarthan P.
+Janarthan P
 
 ## Repository
 (https://github.com/janarthanpk-cmd/Trionix-Sales-Analytics-Dashboard)
